@@ -1,58 +1,18 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "https://excalidraw.com",
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
   "elements": [
-    {
-      "id": "XUYbL6GrLCrK1PHxlTENY",
-      "type": "text",
-      "x": -570.169544197528,
-      "y": -356.4706676290266,
-      "width": 784,
-      "height": 45,
-      "angle": 0,
-      "strokeColor": "#1e1e1e",
-      "backgroundColor": "transparent",
-      "fillStyle": "solid",
-      "strokeWidth": 2,
-      "strokeStyle": "solid",
-      "roughness": 1,
-      "opacity": 100,
-      "groupIds": [],
-      "frameId": null,
-      "index": "b3Z",
-      "roundness": null,
-      "seed": 778605672,
-      "version": 90,
-      "versionNonce": 579755544,
-      "isDeleted": false,
-      "boundElements": null,
-      "updated": 1796150490002,
-      "created": 1796147389816,
-      "link": null,
-      "locked": false,
-      "text": "Controle de Treino",
-      "fontSize": 36,
-      "baseFontSize": null,
-      "fontFamily": 5,
-      "textAlign": "left",
-      "verticalAlign": "top",
-      "containerId": null,
-      "originalText": "Controle de Treino",
-      "autoResize": false,
-      "lineHeight": 1.25,
-      "labelPosition": null
-    },
     {
       "id": "cJn0e1EhcjU-Lax9H8dt0",
       "type": "rectangle",
-      "x": -592.169544197528,
-      "y": -374.4706676290266,
+      "x": -589.7448393857381,
+      "y": -430.0928322685862,
       "width": 369.99999999999994,
       "height": 70,
       "angle": 0,
       "strokeColor": "#1e1e1e",
-      "backgroundColor": "transparent",
+      "backgroundColor": "#a5d8ff",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -65,11 +25,16 @@
         "type": 3
       },
       "seed": 1689801576,
-      "version": 113,
-      "versionNonce": 1688426264,
+      "version": 280,
+      "versionNonce": 1624131017,
       "isDeleted": false,
-      "boundElements": [],
-      "updated": 1796148002153,
+      "boundElements": [
+        {
+          "id": "utWdYtMR8n8AnFyEhD7uU",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1796216838750,
       "created": 1796147439543,
       "link": null,
       "locked": false
@@ -99,7 +64,7 @@
       "version": 199,
       "versionNonce": 1559589912,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147465642,
       "link": null,
@@ -130,7 +95,7 @@
       "version": 221,
       "versionNonce": 190787864,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147528048,
       "link": null,
@@ -149,7 +114,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "NfKcSTeufm30OFwHIOEeo",
@@ -176,7 +142,7 @@
       "version": 196,
       "versionNonce": 529092120,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147560394,
       "link": null,
@@ -195,7 +161,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "YpX6mHPgUNldaQY_arWQh",
@@ -222,7 +189,7 @@
       "version": 211,
       "versionNonce": 1114098456,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147587640,
       "link": null,
@@ -241,7 +208,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "28dHQ7QgP4mZZmI7kT5n8",
@@ -268,7 +236,7 @@
       "version": 235,
       "versionNonce": 1584310296,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147621160,
       "link": null,
@@ -287,7 +255,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "gnmlPmtPos_kVa8v1aTIu",
@@ -314,7 +283,7 @@
       "version": 208,
       "versionNonce": 1871832344,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147629090,
       "link": null,
@@ -333,7 +302,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "fYAcfyh4vabZx81uT3mF2",
@@ -360,7 +330,7 @@
       "version": 203,
       "versionNonce": 1397064216,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147633634,
       "link": null,
@@ -379,7 +349,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "b7VG_Z4jJvS9oZmYLzb7T",
@@ -406,7 +377,7 @@
       "version": 208,
       "versionNonce": 410877720,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147637712,
       "link": null,
@@ -425,7 +396,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "WzJMNMVz0frz--0j_NgpD",
@@ -450,7 +422,7 @@
       "version": 275,
       "versionNonce": 1336794136,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147657685,
       "link": null,
@@ -854,7 +826,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "7wNPZh_jKXFqs5m0_wojI",
@@ -879,7 +852,7 @@
       "version": 188,
       "versionNonce": 1523226904,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147667865,
       "link": null,
@@ -939,7 +912,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "ieNSIcv_U_YJSFhU9l_bh",
@@ -964,7 +938,7 @@
       "version": 187,
       "versionNonce": 1028109848,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147668712,
       "link": null,
@@ -1020,7 +994,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "fIYjVlYpL04Fka6q_G2TD",
@@ -1045,7 +1020,7 @@
       "version": 249,
       "versionNonce": 1813590808,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147682376,
       "link": null,
@@ -1349,7 +1324,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "qyWph_oauIzJkJNehFbR0",
@@ -1374,7 +1350,7 @@
       "version": 194,
       "versionNonce": 498274328,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147685097,
       "link": null,
@@ -1458,7 +1434,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "ta5IcGjsdwwIlH4BIcpGu",
@@ -1483,7 +1460,7 @@
       "version": 188,
       "versionNonce": 436817176,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147686760,
       "link": null,
@@ -1543,7 +1520,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "4-wnenu0mp6qdmcv_V3-z",
@@ -1568,7 +1546,7 @@
       "version": 224,
       "versionNonce": 177203736,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147697897,
       "link": null,
@@ -1772,7 +1750,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "K12p-Nj8OVwiD-Spdjg-c",
@@ -1797,7 +1776,7 @@
       "version": 455,
       "versionNonce": 1245374232,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147706625,
       "link": null,
@@ -2925,7 +2904,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "R72grnSJoBgNEKfpPfvmk",
@@ -2950,7 +2930,7 @@
       "version": 413,
       "versionNonce": 897467416,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147732297,
       "link": null,
@@ -3910,7 +3890,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "5HQY3fIbM5L_S5J8tvVZX",
@@ -3935,7 +3916,7 @@
       "version": 278,
       "versionNonce": 2051932440,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147736921,
       "link": null,
@@ -4355,7 +4336,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "uzDpFIdOxNx8ZYgmMgf9u",
@@ -4380,7 +4362,7 @@
       "version": 349,
       "versionNonce": 1746804248,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147739520,
       "link": null,
@@ -5084,7 +5066,8 @@
       "strokeOptions": {
         "variability": "constant",
         "streamline": 0.5
-      }
+      },
+      "lastCommittedPoint": null
     },
     {
       "id": "qmFP1DEY1enkzDzqNyv2b",
@@ -5156,7 +5139,7 @@
       "version": 357,
       "versionNonce": 1970606872,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148526684,
       "created": 1796147820273,
       "link": null,
@@ -5165,10 +5148,10 @@
     {
       "id": "utWdYtMR8n8AnFyEhD7uU",
       "type": "arrow",
-      "x": -407.18910581437126,
-      "y": -294.69554418248987,
-      "width": 0.6328680792951218,
-      "height": 67.13401574593655,
+      "x": -409.3749201408498,
+      "y": -353.0957213181832,
+      "width": 1.5529462471833995,
+      "height": 125.5341928816299,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -5184,11 +5167,11 @@
         "type": 2
       },
       "seed": 192263704,
-      "version": 133,
-      "versionNonce": 556043544,
+      "version": 182,
+      "versionNonce": 1984731465,
       "isDeleted": false,
-      "boundElements": null,
-      "updated": 1796148004171,
+      "boundElements": [],
+      "updated": 1796216839114,
       "created": 1796147408408,
       "link": null,
       "locked": false,
@@ -5198,15 +5181,24 @@
           0
         ],
         [
-          -0.6328680792951218,
-          67.13401574593655
+          1.5529462471833995,
+          125.5341928816299
         ]
       ],
-      "startBinding": null,
-      "endBinding": null,
+      "startBinding": {
+        "elementId": "cJn0e1EhcjU-Lax9H8dt0",
+        "focus": 0.02777075955632753,
+        "gap": 6.997110950402998
+      },
+      "endBinding": {
+        "elementId": "EMSsi85KInQ6zdA34QfSJ",
+        "focus": 0.0330584620938347,
+        "gap": 12.888011023767973
+      },
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "EMSsi85KInQ6zdA34QfSJ",
@@ -5228,11 +5220,16 @@
       "index": "b4G",
       "roundness": null,
       "seed": 1654876776,
-      "version": 140,
-      "versionNonce": 1013751656,
+      "version": 141,
+      "versionNonce": 1588612713,
       "isDeleted": false,
-      "boundElements": null,
-      "updated": 1796147978177,
+      "boundElements": [
+        {
+          "id": "utWdYtMR8n8AnFyEhD7uU",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1796216838750,
       "created": 1796147825505,
       "link": null,
       "locked": false,
@@ -5271,7 +5268,7 @@
       "version": 279,
       "versionNonce": 1210315368,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148818875,
       "created": 1796148330866,
       "link": null,
@@ -5311,7 +5308,7 @@
       "version": 1485,
       "versionNonce": 924145000,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149398183,
       "link": null,
@@ -5351,7 +5348,7 @@
       "version": 1868,
       "versionNonce": 1203348328,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504351,
       "created": 1796150997148,
       "link": null,
@@ -5391,7 +5388,7 @@
       "version": 1988,
       "versionNonce": 26905112,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154576334,
       "created": 1796154505414,
       "link": null,
@@ -5431,7 +5428,7 @@
       "version": 2108,
       "versionNonce": 1786927384,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157642079,
       "created": 1796157570613,
       "link": null,
@@ -5471,7 +5468,7 @@
       "version": 2292,
       "versionNonce": 837785192,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157799840,
       "created": 1796157737989,
       "link": null,
@@ -5511,7 +5508,7 @@
       "version": 2159,
       "versionNonce": 529950824,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150438594,
       "link": null,
@@ -5551,7 +5548,7 @@
       "version": 2395,
       "versionNonce": 1689429784,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504351,
       "created": 1796150997148,
       "link": null,
@@ -5591,7 +5588,7 @@
       "version": 2469,
       "versionNonce": 363962392,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154511335,
       "created": 1796154505414,
       "link": null,
@@ -5631,7 +5628,7 @@
       "version": 371,
       "versionNonce": 2120714520,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796149288861,
       "created": 1796149270438,
       "link": null,
@@ -5671,7 +5668,7 @@
       "version": 1476,
       "versionNonce": 477961064,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149640286,
       "link": null,
@@ -5711,7 +5708,7 @@
       "version": 1520,
       "versionNonce": 1343581800,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149698039,
       "link": null,
@@ -5751,7 +5748,7 @@
       "version": 1547,
       "versionNonce": 858481000,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149712542,
       "link": null,
@@ -5791,7 +5788,7 @@
       "version": 1569,
       "versionNonce": 1158345832,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149723439,
       "link": null,
@@ -5831,7 +5828,7 @@
       "version": 1611,
       "versionNonce": 998254440,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149733247,
       "link": null,
@@ -5871,7 +5868,7 @@
       "version": 1644,
       "versionNonce": 852949608,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149745143,
       "link": null,
@@ -5911,7 +5908,7 @@
       "version": 1673,
       "versionNonce": 1574661480,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149760567,
       "link": null,
@@ -5953,7 +5950,7 @@
       "version": 140,
       "versionNonce": 49435160,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147914387,
       "link": null,
@@ -5972,7 +5969,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "ouazJh9-7k5mxYh3u67bJ",
@@ -5999,7 +5997,7 @@
       "version": 66,
       "versionNonce": 1511018264,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796147960218,
       "created": 1796147928161,
       "link": null,
@@ -6020,12 +6018,14 @@
         "fixedPoint": [
           0,
           0.5001
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Zsr05cIYxgISBWb9Fn5bC",
@@ -6052,7 +6052,7 @@
       "version": 68,
       "versionNonce": 720693352,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148533716,
       "created": 1796148020987,
       "link": null,
@@ -6071,7 +6071,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Ncr_qtViCuxyt5mEvxns8",
@@ -6096,7 +6097,7 @@
       "version": 410,
       "versionNonce": 1312622872,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148908414,
       "created": 1796148594099,
       "link": null,
@@ -6136,7 +6137,7 @@
       "version": 1597,
       "versionNonce": 903446632,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149484590,
       "link": null,
@@ -6176,7 +6177,7 @@
       "version": 2205,
       "versionNonce": 1921054312,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504351,
       "created": 1796150997148,
       "link": null,
@@ -6256,7 +6257,7 @@
       "version": 530,
       "versionNonce": 408252520,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148936300,
       "created": 1796148910804,
       "link": null,
@@ -6338,7 +6339,7 @@
       "version": 138,
       "versionNonce": 113620072,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148908414,
       "created": 1796148696164,
       "link": null,
@@ -6357,7 +6358,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "YoGlrJJq_C0JzLHUvMFTc",
@@ -6384,7 +6386,7 @@
       "version": 213,
       "versionNonce": 1968200296,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148913640,
       "created": 1796148910804,
       "link": null,
@@ -6403,7 +6405,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "PvMppuX6h7-MuSHV-Iscs",
@@ -6430,7 +6433,7 @@
       "version": 228,
       "versionNonce": 1091020136,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148947996,
       "created": 1796148943181,
       "link": null,
@@ -6449,7 +6452,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "d7nGPtnSVOiDNtV76uH0K",
@@ -6476,7 +6480,7 @@
       "version": 146,
       "versionNonce": 2028742168,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148908414,
       "created": 1796148701654,
       "link": null,
@@ -6495,7 +6499,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "uY6Hh_zwf6lBvEAeFx-Bz",
@@ -6522,7 +6527,7 @@
       "version": 222,
       "versionNonce": 1748066072,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148951973,
       "created": 1796148910804,
       "link": null,
@@ -6541,7 +6546,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "cfiDW23iT82lrJuX-8QS8",
@@ -6568,7 +6574,7 @@
       "version": 140,
       "versionNonce": 334748008,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148790066,
       "created": 1796148740028,
       "link": null,
@@ -6589,12 +6595,14 @@
         "fixedPoint": [
           0,
           0.5001
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "lO5o3dUdcNyjwTDbu1_qp",
@@ -6621,7 +6629,7 @@
       "version": 117,
       "versionNonce": 1821430552,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148792179,
       "created": 1796148754174,
       "link": null,
@@ -6642,12 +6650,14 @@
         "fixedPoint": [
           1,
           0.5001
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "FUgk1VDjOD_Cl9NnhTKfB",
@@ -6672,7 +6682,7 @@
       "version": 125,
       "versionNonce": 1110489880,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154358373,
       "created": 1796148764590,
       "link": null,
@@ -6712,7 +6722,7 @@
       "version": 265,
       "versionNonce": 4429080,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158430143,
       "created": 1796148797566,
       "link": null,
@@ -6752,7 +6762,7 @@
       "version": 327,
       "versionNonce": 1704351512,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152806420,
       "created": 1796152608304,
       "link": null,
@@ -6792,7 +6802,7 @@
       "version": 433,
       "versionNonce": 1215142424,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155998865,
       "created": 1796155987082,
       "link": null,
@@ -6832,7 +6842,7 @@
       "version": 603,
       "versionNonce": 123264280,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159405851,
       "created": 1796159375642,
       "link": null,
@@ -6872,7 +6882,7 @@
       "version": 702,
       "versionNonce": 208293912,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159463177,
       "created": 1796159435651,
       "link": null,
@@ -6912,7 +6922,7 @@
       "version": 819,
       "versionNonce": 775053672,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159489015,
       "created": 1796159477338,
       "link": null,
@@ -6952,7 +6962,7 @@
       "version": 1057,
       "versionNonce": 1642311960,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159569138,
       "created": 1796159533315,
       "link": null,
@@ -6992,7 +7002,7 @@
       "version": 1061,
       "versionNonce": 1896535320,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159585178,
       "created": 1796159541230,
       "link": null,
@@ -7032,7 +7042,7 @@
       "version": 907,
       "versionNonce": 110425368,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159517239,
       "created": 1796159509282,
       "link": null,
@@ -7072,7 +7082,7 @@
       "version": 750,
       "versionNonce": 321041256,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159471825,
       "created": 1796159467581,
       "link": null,
@@ -7114,7 +7124,7 @@
       "version": 90,
       "versionNonce": 611974248,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796148841788,
       "created": 1796148835900,
       "link": null,
@@ -7225,7 +7235,7 @@
       "version": 178,
       "versionNonce": 369626728,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157212309,
       "created": 1796149217077,
       "link": null,
@@ -7246,12 +7256,14 @@
         "fixedPoint": [
           0.48858037649126784,
           0.9537925101460348
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "HA6Zr0Rq0fk95DW7hYi3Z",
@@ -7278,7 +7290,7 @@
       "version": 1121,
       "versionNonce": 714945384,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149544406,
       "link": null,
@@ -7297,7 +7309,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "KRlDXubVAwMUtvkluFf5n",
@@ -7324,7 +7337,7 @@
       "version": 1446,
       "versionNonce": 721290264,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504351,
       "created": 1796150997148,
       "link": null,
@@ -7343,7 +7356,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "8BQcE7P5NvJ5iEi3-NYFu",
@@ -7370,7 +7384,7 @@
       "version": 1063,
       "versionNonce": 1383237224,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149557510,
       "link": null,
@@ -7401,7 +7415,7 @@
       "version": 1112,
       "versionNonce": 438663528,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149607121,
       "link": null,
@@ -7432,7 +7446,7 @@
       "version": 1128,
       "versionNonce": 1963068520,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149615736,
       "link": null,
@@ -7463,7 +7477,7 @@
       "version": 1163,
       "versionNonce": 215236456,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149616174,
       "link": null,
@@ -7494,7 +7508,7 @@
       "version": 1087,
       "versionNonce": 1911034472,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149579222,
       "link": null,
@@ -7525,7 +7539,7 @@
       "version": 1109,
       "versionNonce": 1258915176,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149586590,
       "link": null,
@@ -7556,7 +7570,7 @@
       "version": 1124,
       "versionNonce": 92575848,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796149591439,
       "link": null,
@@ -7618,7 +7632,7 @@
       "version": 333,
       "versionNonce": 423675496,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157204692,
       "created": 1796149203831,
       "link": null,
@@ -7639,12 +7653,14 @@
         "fixedPoint": [
           0.5003941415077363,
           0.0821444618023504
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "eRRSli_qKCaMrJHLLcvJz",
@@ -7783,7 +7799,7 @@
       "version": 176,
       "versionNonce": 150972952,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504351,
       "created": 1796149226535,
       "link": null,
@@ -7805,11 +7821,13 @@
         "fixedPoint": [
           0.3781143178234087,
           0.6218856821765915
-        ]
+        ],
+        "focus": 0
       },
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "xIrlhbJaHY3wEyJhXYK8l",
@@ -7836,7 +7854,7 @@
       "version": 275,
       "versionNonce": 1808336744,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796156203078,
       "created": 1796156192747,
       "link": null,
@@ -7855,7 +7873,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "rEi3iM_dcwrE_vgWdgFEh",
@@ -7880,7 +7899,7 @@
       "version": 562,
       "versionNonce": 1412931176,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150094084,
       "link": null,
@@ -7920,7 +7939,7 @@
       "version": 730,
       "versionNonce": 1188293736,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156310626,
       "link": null,
@@ -7960,7 +7979,7 @@
       "version": 881,
       "versionNonce": 701874456,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504351,
       "created": 1796150997149,
       "link": null,
@@ -8000,7 +8019,7 @@
       "version": 968,
       "versionNonce": 1414373992,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154580808,
       "created": 1796154505414,
       "link": null,
@@ -8040,7 +8059,7 @@
       "version": 1078,
       "versionNonce": 1472733464,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157625640,
       "created": 1796157570613,
       "link": null,
@@ -8082,7 +8101,7 @@
       "version": 428,
       "versionNonce": 1401393512,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150414745,
       "link": null,
@@ -8101,7 +8120,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "842Th24dE3Did31TsVteA",
@@ -8128,7 +8148,7 @@
       "version": 777,
       "versionNonce": 1479834728,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796150997149,
       "link": null,
@@ -8147,7 +8167,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "QvAJv_uluc_Fs-yhO5EyB",
@@ -8174,7 +8195,7 @@
       "version": 851,
       "versionNonce": 1362268440,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154511335,
       "created": 1796154505414,
       "link": null,
@@ -8193,7 +8214,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "4GgBQlX7UaqIYVCUX2vqB",
@@ -8220,7 +8242,7 @@
       "version": 950,
       "versionNonce": 1436471832,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157587373,
       "created": 1796157570613,
       "link": null,
@@ -8239,7 +8261,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "6HRMeCg49sd_fGdnyYZZs",
@@ -8266,7 +8289,7 @@
       "version": 492,
       "versionNonce": 1784751208,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150740388,
       "link": null,
@@ -8285,7 +8308,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Kzi3TiYCoLya2DWD_C-P2",
@@ -8312,7 +8336,7 @@
       "version": 731,
       "versionNonce": 1353571864,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796150997149,
       "link": null,
@@ -8331,7 +8355,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "ZzjDXppf5QGmIWsMuvWib",
@@ -8358,7 +8383,7 @@
       "version": 805,
       "versionNonce": 334540312,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154511335,
       "created": 1796154505414,
       "link": null,
@@ -8377,7 +8402,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "ppbJSOlpj232z_clZLBCU",
@@ -8404,7 +8430,7 @@
       "version": 1016,
       "versionNonce": 1750912536,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157858421,
       "created": 1796157570613,
       "link": null,
@@ -8423,7 +8449,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "efxQnJKaLyPceHSJwAZ8S",
@@ -8448,7 +8475,7 @@
       "version": 280,
       "versionNonce": 915429224,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150832444,
       "link": null,
@@ -8484,7 +8511,7 @@
       "version": 516,
       "versionNonce": 1077456744,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796150997149,
       "link": null,
@@ -8520,7 +8547,7 @@
       "version": 590,
       "versionNonce": 1927490328,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154511335,
       "created": 1796154505414,
       "link": null,
@@ -8556,7 +8583,7 @@
       "version": 294,
       "versionNonce": 1013000808,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150857339,
       "link": null,
@@ -8592,7 +8619,7 @@
       "version": 530,
       "versionNonce": 8018712,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796150997149,
       "link": null,
@@ -8628,7 +8655,7 @@
       "version": 604,
       "versionNonce": 679348248,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154511335,
       "created": 1796154505414,
       "link": null,
@@ -8664,7 +8691,7 @@
       "version": 262,
       "versionNonce": 379559272,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152322765,
       "created": 1796150898081,
       "link": null,
@@ -8700,7 +8727,7 @@
       "version": 498,
       "versionNonce": 524190312,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796150997149,
       "link": null,
@@ -8736,7 +8763,7 @@
       "version": 572,
       "versionNonce": 11879704,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154511335,
       "created": 1796154505414,
       "link": null,
@@ -8772,7 +8799,7 @@
       "version": 291,
       "versionNonce": 1538209816,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796151128700,
       "link": null,
@@ -8814,7 +8841,7 @@
       "version": 189,
       "versionNonce": 1678898536,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796151275612,
       "link": null,
@@ -8833,7 +8860,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "5xNc1lSwsy8Q_2vqyzymj",
@@ -8860,7 +8888,7 @@
       "version": 407,
       "versionNonce": 1575980568,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152807056,
       "created": 1796152414941,
       "link": null,
@@ -8879,7 +8907,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "5FELsUx_50E6kmJuF2YEp",
@@ -8906,7 +8935,7 @@
       "version": 167,
       "versionNonce": 418068840,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796152806744,
       "created": 1796152551372,
       "link": null,
@@ -8925,7 +8954,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Ulz9VORkZ5cV0i_bMQitK",
@@ -8952,7 +8982,7 @@
       "version": 210,
       "versionNonce": 1465663592,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796156232126,
       "created": 1796152536496,
       "link": null,
@@ -8971,7 +9001,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "9r2RbFrJFVqV1o0xnIGO8",
@@ -9094,7 +9125,7 @@
       "version": 271,
       "versionNonce": 1140787304,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796152891002,
       "link": null,
@@ -9134,7 +9165,7 @@
       "version": 428,
       "versionNonce": 549581416,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156384829,
       "link": null,
@@ -9174,7 +9205,7 @@
       "version": 456,
       "versionNonce": 2036721432,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154761341,
       "created": 1796154505414,
       "link": null,
@@ -9216,7 +9247,7 @@
       "version": 181,
       "versionNonce": 1168249368,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796153034265,
       "link": null,
@@ -9235,7 +9266,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "v6FltuMJMAPTQW3LKS9FU",
@@ -9262,7 +9294,7 @@
       "version": 129,
       "versionNonce": 1792129896,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796153410602,
       "link": null,
@@ -9281,7 +9313,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "h63QBI6wYwJlhlM5ASE7E",
@@ -9308,7 +9341,7 @@
       "version": 152,
       "versionNonce": 718671464,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796153774491,
       "link": null,
@@ -9327,7 +9360,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "xd2XLpkvJyVrobUNTN2Gz",
@@ -9352,7 +9386,7 @@
       "version": 286,
       "versionNonce": 818417432,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796153530411,
       "link": null,
@@ -9430,7 +9464,7 @@
       "version": 462,
       "versionNonce": 1014611224,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157581920,
       "created": 1796156206929,
       "link": null,
@@ -9449,7 +9483,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "M0izxn_qwZlcHqRZrfT-e",
@@ -9507,7 +9542,7 @@
       "version": 110,
       "versionNonce": 752353640,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154504352,
       "created": 1796154059246,
       "link": null,
@@ -9532,7 +9567,8 @@
         "fixedPoint": [
           1,
           0.5001
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": {
         "elementId": "gQnN9nohsl0nOZW6U-pzW",
@@ -9540,11 +9576,13 @@
         "fixedPoint": [
           0.9294478527607363,
           0.07055214723926438
-        ]
+        ],
+        "focus": 0
       },
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "qbG13d6WSuIlk12jgqMVW",
@@ -9571,7 +9609,7 @@
       "version": 260,
       "versionNonce": 1445592088,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158806457,
       "created": 1796154080006,
       "link": null,
@@ -9590,7 +9628,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "fMsmiJh-wj6clPn-c93pX",
@@ -9617,7 +9656,7 @@
       "version": 335,
       "versionNonce": 322135144,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158760530,
       "created": 1796158730880,
       "link": null,
@@ -9636,7 +9675,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "9Y653QxxGMKJG9LQuKaYg",
@@ -9663,7 +9703,7 @@
       "version": 362,
       "versionNonce": 563345000,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159209612,
       "created": 1796159206314,
       "link": null,
@@ -9682,7 +9722,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Ri_9UG0OgDJUBYZjJZhcB",
@@ -9709,7 +9750,7 @@
       "version": 494,
       "versionNonce": 1992373528,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158897641,
       "created": 1796158871601,
       "link": null,
@@ -9728,7 +9769,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "BcZBz26J5KPGv0OM07Omg",
@@ -9755,7 +9797,7 @@
       "version": 544,
       "versionNonce": 442216216,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158837008,
       "created": 1796158782752,
       "link": null,
@@ -9774,7 +9816,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "T86K03LMzAcGe40d1UjiP",
@@ -9801,7 +9844,7 @@
       "version": 703,
       "versionNonce": 1477104152,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158897641,
       "created": 1796158871601,
       "link": null,
@@ -9820,7 +9863,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "06TGHSKd3JKGxAANbykvF",
@@ -9847,7 +9891,7 @@
       "version": 496,
       "versionNonce": 1738872424,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158536651,
       "created": 1796158500010,
       "link": null,
@@ -9870,7 +9914,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "us4czLZi-hHoyCHvaL-YH",
@@ -9897,7 +9942,7 @@
       "version": 296,
       "versionNonce": 1457429016,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158889651,
       "created": 1796155384521,
       "link": null,
@@ -9916,7 +9961,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "dwBKzY8oZ3Q5VHZ_STSLM",
@@ -9943,7 +9989,7 @@
       "version": 436,
       "versionNonce": 894797080,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158614623,
       "created": 1796158593600,
       "link": null,
@@ -9962,7 +10008,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "WbEEYPNKB-mExdxqSNUjx",
@@ -9989,7 +10036,7 @@
       "version": 308,
       "versionNonce": 1815044968,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158859533,
       "created": 1796154091702,
       "link": null,
@@ -10020,7 +10067,7 @@
       "version": 386,
       "versionNonce": 1538679400,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158846999,
       "created": 1796158730880,
       "link": null,
@@ -10051,7 +10098,7 @@
       "version": 413,
       "versionNonce": 1670965608,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159209612,
       "created": 1796159206314,
       "link": null,
@@ -10082,7 +10129,7 @@
       "version": 545,
       "versionNonce": 2014891800,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158897641,
       "created": 1796158871601,
       "link": null,
@@ -10113,7 +10160,7 @@
       "version": 606,
       "versionNonce": 788339816,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158852785,
       "created": 1796158782752,
       "link": null,
@@ -10144,7 +10191,7 @@
       "version": 765,
       "versionNonce": 1063201816,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158897641,
       "created": 1796158871601,
       "link": null,
@@ -10175,7 +10222,7 @@
       "version": 304,
       "versionNonce": 79597160,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158542410,
       "created": 1796158495523,
       "link": null,
@@ -10206,7 +10253,7 @@
       "version": 342,
       "versionNonce": 1698681192,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158906808,
       "created": 1796155384521,
       "link": null,
@@ -10237,7 +10284,7 @@
       "version": 399,
       "versionNonce": 423664488,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158618689,
       "created": 1796158593600,
       "link": null,
@@ -10268,7 +10315,7 @@
       "version": 679,
       "versionNonce": 1857603864,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155771607,
       "created": 1796155640788,
       "link": null,
@@ -10299,7 +10346,7 @@
       "version": 704,
       "versionNonce": 951880552,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155692736,
       "created": 1796155640788,
       "link": null,
@@ -10320,12 +10367,14 @@
         "fixedPoint": [
           0.35311145333443106,
           0.3531114533344313
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "oeosS-iYXEeGqnYzCbSLo",
@@ -10350,7 +10399,7 @@
       "version": 411,
       "versionNonce": 37664360,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158859533,
       "created": 1796154161532,
       "link": null,
@@ -10390,7 +10439,7 @@
       "version": 529,
       "versionNonce": 109958504,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158846999,
       "created": 1796158730880,
       "link": null,
@@ -10430,7 +10479,7 @@
       "version": 649,
       "versionNonce": 16268056,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159245154,
       "created": 1796159206315,
       "link": null,
@@ -10470,7 +10519,7 @@
       "version": 688,
       "versionNonce": 1741809944,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158897641,
       "created": 1796158871601,
       "link": null,
@@ -10510,7 +10559,7 @@
       "version": 776,
       "versionNonce": 1961709416,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158852785,
       "created": 1796158782752,
       "link": null,
@@ -10550,7 +10599,7 @@
       "version": 935,
       "versionNonce": 1290077720,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158897641,
       "created": 1796158871601,
       "link": null,
@@ -10590,7 +10639,7 @@
       "version": 403,
       "versionNonce": 1823373416,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158572368,
       "created": 1796158549538,
       "link": null,
@@ -10630,7 +10679,7 @@
       "version": 456,
       "versionNonce": 454124648,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158906808,
       "created": 1796155384521,
       "link": null,
@@ -10670,7 +10719,7 @@
       "version": 512,
       "versionNonce": 140940056,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158661255,
       "created": 1796158640530,
       "link": null,
@@ -10712,7 +10761,7 @@
       "version": 52,
       "versionNonce": 1236235032,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154806759,
       "created": 1796154793544,
       "link": null,
@@ -10731,7 +10780,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "M-esAkN6cUIu7wnKRewJX",
@@ -10758,7 +10808,7 @@
       "version": 197,
       "versionNonce": 2081444200,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157806101,
       "created": 1796157570613,
       "link": null,
@@ -10777,7 +10827,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "hXw-uWBRvDE784aM9ucce",
@@ -10804,7 +10855,7 @@
       "version": 236,
       "versionNonce": 1301927704,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157813424,
       "created": 1796157808086,
       "link": null,
@@ -10823,7 +10874,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "J9KoftIul2iSrSUJVDg8b",
@@ -10850,7 +10902,7 @@
       "version": 21,
       "versionNonce": 1186768488,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154811205,
       "created": 1796154810344,
       "link": null,
@@ -10869,7 +10921,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "ov96sLDPs832e24bYZiCo",
@@ -10896,7 +10949,7 @@
       "version": 166,
       "versionNonce": 64087144,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157806101,
       "created": 1796157570613,
       "link": null,
@@ -10915,7 +10968,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "yTGcR2Vy6I6kB56barlZX",
@@ -10942,7 +10996,7 @@
       "version": 205,
       "versionNonce": 1333736472,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157813424,
       "created": 1796157808086,
       "link": null,
@@ -10961,7 +11015,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "K0LP8YaXt85vrEAe9Q-tn",
@@ -10988,7 +11043,7 @@
       "version": 19,
       "versionNonce": 1346134632,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796154815693,
       "created": 1796154814840,
       "link": null,
@@ -11007,7 +11062,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "y_eZ3wvh4SKtrX-OkIREq",
@@ -11034,7 +11090,7 @@
       "version": 164,
       "versionNonce": 1676220264,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157806101,
       "created": 1796157570613,
       "link": null,
@@ -11053,7 +11109,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "3h6KpeoUoRoYok6ACCtXz",
@@ -11080,7 +11137,7 @@
       "version": 203,
       "versionNonce": 112259352,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157813424,
       "created": 1796157808086,
       "link": null,
@@ -11099,7 +11156,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "KdwS4QVXwWwaDGsoC5gVy",
@@ -11124,7 +11182,7 @@
       "version": 212,
       "versionNonce": 2077607528,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155440232,
       "created": 1796155173087,
       "link": null,
@@ -11164,7 +11222,7 @@
       "version": 626,
       "versionNonce": 916822040,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796157898786,
       "link": null,
@@ -11206,7 +11264,7 @@
       "version": 51,
       "versionNonce": 1701278744,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155363114,
       "created": 1796155355368,
       "link": null,
@@ -11225,7 +11283,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "ZLMCMklrKfbyqw6TLxF47",
@@ -11252,7 +11311,7 @@
       "version": 43,
       "versionNonce": 1937822488,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155369775,
       "created": 1796155367847,
       "link": null,
@@ -11271,7 +11330,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "CFu-8XOpcjk2Ip2zkWl5r",
@@ -11296,7 +11356,7 @@
       "version": 127,
       "versionNonce": 334489112,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155771607,
       "created": 1796155717381,
       "link": null,
@@ -11338,7 +11398,7 @@
       "version": 187,
       "versionNonce": 262606872,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155964409,
       "created": 1796155835202,
       "link": null,
@@ -11357,7 +11417,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Gaw7crBeOeKtawXkyqNe4",
@@ -11384,7 +11445,7 @@
       "version": 107,
       "versionNonce": 1595168616,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796155962058,
       "created": 1796155946684,
       "link": null,
@@ -11403,7 +11464,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "n3arVLdFLgdHhgS39t6JZ",
@@ -11430,7 +11492,7 @@
       "version": 256,
       "versionNonce": 231207784,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796156237626,
       "created": 1796155860953,
       "link": null,
@@ -11449,7 +11511,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "vzR63vpLlbAWSlnqnl8u2",
@@ -11512,7 +11575,7 @@
       "version": 135,
       "versionNonce": 1868986472,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156328306,
       "link": null,
@@ -11531,7 +11594,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "9GXTXgecj9ikVnYzdEyon",
@@ -11556,7 +11620,7 @@
       "version": 238,
       "versionNonce": 399190888,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156347692,
       "link": null,
@@ -11596,7 +11660,7 @@
       "version": 403,
       "versionNonce": 1461812840,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156529114,
       "link": null,
@@ -11638,7 +11702,7 @@
       "version": 296,
       "versionNonce": 506818920,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156486299,
       "link": null,
@@ -11660,11 +11724,13 @@
         "fixedPoint": [
           0.4798645784254974,
           0.5491148102063793
-        ]
+        ],
+        "focus": 0
       },
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "WlqMSRbfDjz-UftwbUwC-",
@@ -11691,7 +11757,7 @@
       "version": 171,
       "versionNonce": 1683162216,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156503461,
       "link": null,
@@ -11710,7 +11776,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Qv6nfV5K85zqV-gmRhPBC",
@@ -11737,7 +11804,7 @@
       "version": 143,
       "versionNonce": 1464219496,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156591210,
       "link": null,
@@ -11756,7 +11823,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "XEp4EOUnqlDu7w9K49NNG",
@@ -11783,7 +11851,7 @@
       "version": 139,
       "versionNonce": 190515816,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156605419,
       "link": null,
@@ -11802,7 +11870,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "0bpd2IE7hxW6Fcv0sOutD",
@@ -11829,7 +11898,7 @@
       "version": 157,
       "versionNonce": 727547240,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156612893,
       "link": null,
@@ -11848,7 +11917,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "e1V7FWY4r-RAL1bbKZXBs",
@@ -11875,7 +11945,7 @@
       "version": 106,
       "versionNonce": 681152616,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156617444,
       "link": null,
@@ -11894,7 +11964,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "sWfRD-5EJ_rOdNGudGESZ",
@@ -11921,7 +11992,7 @@
       "version": 104,
       "versionNonce": 1792754536,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156622138,
       "link": null,
@@ -11940,7 +12011,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "qiGN5kTEX5kOCyhf1xNxF",
@@ -11986,7 +12058,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "KQVb8w_XIi9gXUIpUAdbA",
@@ -12032,7 +12105,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "DyS53KmRhuRnK844VIQpN",
@@ -12078,7 +12152,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "XrUqS4JFgen7oSroCgiow",
@@ -12124,7 +12199,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "i0yUxQoPpi58gfcpUfMKW",
@@ -12325,7 +12401,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "c6jAnnWSoqkVsJKjZTfg5",
@@ -12371,7 +12448,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "RjcrP2NKextlLAiLDIGUn",
@@ -12417,7 +12495,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "SmknvaPFFppN7AOk3D6mb",
@@ -12463,7 +12542,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "jQO2SjnivcvpfTUtj_uPM",
@@ -12555,7 +12635,7 @@
       "version": 93,
       "versionNonce": 2036081256,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157184987,
       "created": 1796156696009,
       "link": null,
@@ -12631,7 +12711,7 @@
       "version": 240,
       "versionNonce": 11864856,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158287995,
       "created": 1796158240311,
       "link": null,
@@ -12753,7 +12833,7 @@
       "version": 102,
       "versionNonce": 1835098216,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157386931,
       "created": 1796157295117,
       "link": null,
@@ -12772,7 +12852,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "I-RkIP1tZuBbY_Y0F4YzM",
@@ -12799,7 +12880,7 @@
       "version": 131,
       "versionNonce": 493159784,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157383119,
       "created": 1796157319865,
       "link": null,
@@ -12818,7 +12899,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "wuX5pyw03dSJuuglARH0E",
@@ -12845,7 +12927,7 @@
       "version": 88,
       "versionNonce": 1984095000,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157381358,
       "created": 1796157329037,
       "link": null,
@@ -12864,7 +12946,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "fo41RVI71yU9uilQgnaP7",
@@ -12931,7 +13014,7 @@
       "version": 65,
       "versionNonce": 805609064,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158216222,
       "created": 1796157820142,
       "link": null,
@@ -12962,7 +13045,7 @@
       "version": 80,
       "versionNonce": 668740200,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796157835943,
       "created": 1796157832824,
       "link": null,
@@ -12993,7 +13076,7 @@
       "version": 110,
       "versionNonce": 57333016,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158079815,
       "link": null,
@@ -13012,7 +13095,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "elawYQHVjikHJSMJXIY7r",
@@ -13039,7 +13123,7 @@
       "version": 67,
       "versionNonce": 1585476120,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158097470,
       "link": null,
@@ -13058,7 +13142,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "FZwIrQCIBPFzhoHLYEE9q",
@@ -13085,7 +13170,7 @@
       "version": 66,
       "versionNonce": 1591373592,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158100895,
       "link": null,
@@ -13104,7 +13189,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "H31s5Ua8qSL3NxMhuHlHa",
@@ -13129,7 +13215,7 @@
       "version": 154,
       "versionNonce": 485280792,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158128919,
       "link": null,
@@ -13171,7 +13257,7 @@
       "version": 91,
       "versionNonce": 44796184,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158142199,
       "link": null,
@@ -13190,7 +13276,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "ybCpUj31ruSdSQW6GfpQx",
@@ -13217,7 +13304,7 @@
       "version": 67,
       "versionNonce": 462071320,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158146686,
       "link": null,
@@ -13236,7 +13323,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "dxAezTFv1Qij1sv8Z258w",
@@ -13263,7 +13351,7 @@
       "version": 68,
       "versionNonce": 1685988120,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158149967,
       "link": null,
@@ -13282,7 +13370,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "fumD0JhNr2Q3j58RaUX_m",
@@ -13309,7 +13398,7 @@
       "version": 75,
       "versionNonce": 469368856,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158157039,
       "link": null,
@@ -13328,7 +13417,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "8IA2ZNu0QvQ1ZIfuFLkz-",
@@ -13355,7 +13445,7 @@
       "version": 75,
       "versionNonce": 301088024,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158175830,
       "created": 1796158161062,
       "link": null,
@@ -13374,7 +13464,8 @@
       "endBinding": null,
       "startArrowhead": null,
       "endArrowhead": null,
-      "polygon": false
+      "polygon": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "yUdBCWXccr_5e7zd_5_wt",
@@ -13401,7 +13492,7 @@
       "version": 49,
       "versionNonce": 1456162840,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796158231806,
       "created": 1796158184831,
       "link": null,
@@ -13422,7 +13513,8 @@
         "fixedPoint": [
           0.5106724668269491,
           0.640599172833669
-        ]
+        ],
+        "focus": 0
       },
       "endBinding": {
         "elementId": "uHaRALKRFuSqoj1fbLo6v",
@@ -13430,11 +13522,13 @@
         "fixedPoint": [
           0.5083791428519917,
           0.6973390877967743
-        ]
+        ],
+        "focus": 0
       },
       "startArrowhead": null,
       "endArrowhead": "arrow",
-      "elbowed": false
+      "elbowed": false,
+      "lastCommittedPoint": null
     },
     {
       "id": "Rrzk5bwWRxi_Ioz-KNJdV",
@@ -13459,7 +13553,7 @@
       "version": 141,
       "versionNonce": 2109691752,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159010198,
       "created": 1796158977994,
       "link": null,
@@ -13499,7 +13593,7 @@
       "version": 404,
       "versionNonce": 220522520,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159183827,
       "created": 1796159046777,
       "link": null,
@@ -13539,7 +13633,7 @@
       "version": 593,
       "versionNonce": 2032356888,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159332138,
       "created": 1796159291021,
       "link": null,
@@ -13579,7 +13673,7 @@
       "version": 674,
       "versionNonce": 2137399832,
       "isDeleted": false,
-      "boundElements": null,
+      "boundElements": [],
       "updated": 1796159349871,
       "created": 1796159340437,
       "link": null,
@@ -13595,14 +13689,53 @@
       "autoResize": false,
       "lineHeight": 1.25,
       "labelPosition": null
+    },
+    {
+      "id": "XUYbL6GrLCrK1PHxlTENY",
+      "type": "text",
+      "x": -570.4976913921302,
+      "y": -416.80163908676803,
+      "width": 330.49522784509827,
+      "height": 45,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b6T",
+      "roundness": null,
+      "seed": 778605672,
+      "version": 291,
+      "versionNonce": 564255689,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1796216834309,
+      "created": 1796147389816,
+      "link": null,
+      "locked": false,
+      "text": "Controle de Treino",
+      "fontSize": 36,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Controle de Treino",
+      "autoResize": false,
+      "lineHeight": 1.25,
+      "labelPosition": null
     }
   ],
   "appState": {
     "gridSize": 20,
     "gridStep": 5,
     "gridModeEnabled": false,
-    "viewBackgroundColor": "#ffffff",
-    "lockedMultiSelections": {}
+    "viewBackgroundColor": "#ffffff"
   },
   "files": {
     "12c0ccf4cd7ac7bdeb9027c1c1c5e39a0b1d140a": {
