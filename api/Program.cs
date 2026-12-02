@@ -2,6 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi;
 
 using api.Data;
 using api.Models;
@@ -28,6 +29,22 @@ builder.Services.AddSwaggerGen(options =>
         Title = "Controle de Treinos de Academia",
         Version = "v1",
         Description = "API REST para gerenciamento de treinos de academia, permitindo o cadastro e a autenticação de usuárias, o gerenciamento de exercícios, a criação e organização de treinos, o registro de sessões realizadas e o acompanhamento do histórico e das cargas utilizadas."
+    });
+
+    // Configuração da autenticação JWT no Swagger
+    options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+    {
+        Name = "Authorization",
+        In = ParameterLocation.Header,
+        Type = SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        Description = "Autenticação utilizando token JWT."
+    });
+
+    options.AddSecurityRequirement(document => new OpenApiSecurityRequirement
+    {
+        [new OpenApiSecuritySchemeReference("Bearer", document)] = []
     });
 });
 
@@ -60,6 +77,10 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     });
 
 builder.Services.AddAuthorization();
+
+// Configuração do acesso ao contexto HTTP e identificação da usuária autenticada
+builder.Services.AddHttpContextAccessor();
+builder.Services.AddScoped<IUsuariaAutenticadaService, UsuariaAutenticadaService>();
 
 var app = builder.Build();
 
