@@ -110,7 +110,7 @@ Exemplo:
 http://localhost:5235/swagger/index.html
 ```
 
-A interface Swagger permite visualizar e testar os endpoints disponíveis.
+A interface Swagger permite visualizar e testar os endpoints disponíveis, incluindo aqueles que exigem autenticação por token JWT.
 
 ## Banco de dados
 
@@ -158,7 +158,11 @@ As funcionalidades de cadastro e login incluem:
 - Armazenamento de senhas utilizando hash.
 - Verificação das credenciais durante o login.
 - Geração de token JWT após autenticação bem-sucedida.
-- Validação de tokens JWT nas requisições autenticadas.
+- Configuração da autenticação e validação de tokens JWT nas requisições.
+- Identificação da usuária autenticada a partir das informações do token JWT.
+- Centralização da recuperação do ID da usuária por meio do `UsuariaAutenticadaService`.
+- Proteção de endpoints utilizando o atributo `[Authorize]`.
+- Configuração do Swagger para informar tokens JWT e testar endpoints autenticados.
 
 ## Status do desenvolvimento
 
@@ -174,7 +178,11 @@ As funcionalidades de cadastro e login incluem:
 - [x] Implementação do cadastro e login de usuárias.
 - [x] Implementação da geração e validação de tokens JWT.
 - [x] Configuração do Swagger para documentação e testes manuais.
+- [x] Implementação da identificação da usuária autenticada pelo token JWT.
+- [x] Teste da proteção de endpoint com autenticação JWT.
+- [ ] Proteção das demais rotas da API.
+- [ ] Isolamento dos dados de exercícios, treinos, sessões e registros por usuária.
 - [ ] Implementação das demais funcionalidades da API.
-- [ ] Proteção e testes de acesso aos endpoints autenticados.
+- [ ] Testes de acesso e isolamento dos dados entre diferentes usuárias.
 - [ ] Implementação dos testes automatizados.
 - [ ] Publicação da API.
