@@ -9,7 +9,9 @@ API REST desenvolvida em C# com .NET 10 para auxiliar mulheres que treinam sem a
 - **ASP.NET Core** — construção da API REST.
 - **Entity Framework Core** — mapeamento objeto-relacional (ORM).
 - **SQLite** — banco de dados relacional.
-- **OpenAPI** — documentação dos endpoints da API.
+- **OpenAPI e Swagger** — documentação e interface para testar os endpoints da API.
+- **JWT (JSON Web Token)** — autenticação e validação de tokens.
+- **PasswordHasher** — geração e verificação de hashes de senhas.
 
 ## Modelagem de dados
 
@@ -32,7 +34,7 @@ Para executar o projeto, é necessário ter instalado:
 
 - .NET SDK 10.
 - Entity Framework Core CLI (`dotnet-ef`) na versão 10.
-- SQLite (opcional para consultar o banco pelo terminal).
+- SQLite (opcional, para consultar o banco pelo terminal).
 
 ## Como executar o projeto
 
@@ -42,7 +44,7 @@ Para executar o projeto, é necessário ter instalado:
 git clone https://github.com/SamlaManathe/controle-treinos.git
 ```
 
-Entre na pasta do projeto:
+Entre na pasta da API:
 
 ```bash
 cd controle-treinos/api
@@ -54,7 +56,33 @@ cd controle-treinos/api
 dotnet restore
 ```
 
-### 3. Criar ou atualizar o banco de dados
+### 3. Configurar as variáveis de autenticação
+
+A API utiliza JWT para autenticação. Para isso, é necessário criar localmente o arquivo `appsettings.Secrets.json` dentro da pasta `api`.
+
+Gere uma chave aleatória com o comando:
+
+```bash
+openssl rand -base64 32
+```
+
+Copie o resultado e crie o arquivo `appsettings.Secrets.json` com o seguinte conteúdo:
+
+```json
+{
+  "Jwt": {
+    "Key": "COLE_A_CHAVE_GERADA_AQUI",
+    "Issuer": "ControleTreinos",
+    "Audience": "ControleTreinos"
+  }
+}
+```
+
+Substitua `COLE_A_CHAVE_GERADA_AQUI` pela chave gerada no terminal.
+
+**Importante:** esse arquivo contém informações sensíveis e está incluído no `.gitignore`. Não deve ser enviado ao repositório.
+
+### 4. Criar ou atualizar o banco de dados
 
 Execute as migrações:
 
@@ -64,13 +92,25 @@ dotnet ef database update
 
 Esse comando cria o banco SQLite e as tabelas definidas pelas migrações, caso ainda não existam.
 
-### 4. Executar a API
+### 5. Executar a API
 
 ```bash
 dotnet run
 ```
 
 A aplicação será iniciada nos endereços informados pelo terminal.
+
+### 6. Acessar a documentação Swagger
+
+Com a API em execução, acesse pelo navegador o endereço informado no terminal, acrescentando `/swagger/index.html`.
+
+Exemplo:
+
+```text
+http://localhost:5235/swagger/index.html
+```
+
+A interface Swagger permite visualizar e testar os endpoints disponíveis, incluindo aqueles que exigem autenticação por token JWT.
 
 ## Banco de dados
 
@@ -106,6 +146,24 @@ Para aplicar as migrações:
 dotnet ef database update
 ```
 
+## Autenticação
+
+A API utiliza JWT (JSON Web Token) para autenticação das usuárias.
+
+As funcionalidades de cadastro e login incluem:
+
+- Cadastro de usuárias com nome, e-mail e senha.
+- Verificação de e-mails duplicados.
+- Validação de senha com no mínimo 8 caracteres.
+- Armazenamento de senhas utilizando hash.
+- Verificação das credenciais durante o login.
+- Geração de token JWT após autenticação bem-sucedida.
+- Configuração da autenticação e validação de tokens JWT nas requisições.
+- Identificação da usuária autenticada a partir das informações do token JWT.
+- Centralização da recuperação do ID da usuária por meio do `UsuariaAutenticadaService`.
+- Proteção de endpoints utilizando o atributo `[Authorize]`.
+- Configuração do Swagger para informar tokens JWT e testar endpoints autenticados.
+
 ## Status do desenvolvimento
 
 - [x] Planejamento e ideação do projeto.
@@ -117,7 +175,14 @@ dotnet ef database update
 - [x] Configuração do banco de dados SQLite.
 - [x] Criação das entidades e do contexto do banco de dados.
 - [x] Criação e aplicação da migração inicial.
-- [ ] Implementação das funcionalidades da API.
-- [ ] Implementação da autenticação.
+- [x] Implementação do cadastro e login de usuárias.
+- [x] Implementação da geração e validação de tokens JWT.
+- [x] Configuração do Swagger para documentação e testes manuais.
+- [x] Implementação da identificação da usuária autenticada pelo token JWT.
+- [x] Teste da proteção de endpoint com autenticação JWT.
+- [ ] Proteção das demais rotas da API.
+- [ ] Isolamento dos dados de exercícios, treinos, sessões e registros por usuária.
+- [ ] Implementação das demais funcionalidades da API.
+- [ ] Testes de acesso e isolamento dos dados entre diferentes usuárias.
 - [ ] Implementação dos testes automatizados.
 - [ ] Publicação da API.
