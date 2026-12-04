@@ -27,20 +27,96 @@ public class ExercicioService
         var (nome, grupoMuscular) = ValidarDados(dto.Nome, dto.GrupoMuscular);
 
         var exercicio = new Exercicio
+        {
+            Nome = nome,
+            GrupoMuscular = grupoMuscular,
+            UsuariaId = usuariaId
+        };
+
+        await _repository.AdicionarAsync(exercicio, cancellationToken);
+
+        return ParaResposta(exercicio);
+    }
+
+    private static ExercicioRespostaDTO ParaResposta(Exercicio exercicio)
     {
-        Nome = nome,
-        GrupoMuscular = grupoMuscular,
-        UsuariaId = usuariaId
-    };
-
-    await _repository.AdicionarAsync(exercicio, cancellationToken);
-
-    return new ExercicioRespostaDTO
+        return new ExercicioRespostaDTO
     {
         Id = exercicio.Id,
         Nome = exercicio.Nome,
         GrupoMuscular = exercicio.GrupoMuscular
     };
+    }
+
+    public async Task<List<ExercicioRespostaDTO>> ListarAsync(
+        int usuariaId,
+        CancellationToken cancellationToken)
+    {
+        var exercicios = await _repository.ListarPorUsuariaAsync(
+            usuariaId, cancellationToken);
+
+        return exercicios.Select(ParaResposta).ToList();
+    }
+
+    public async Task<ExercicioRespostaDTO?> BuscarPorIdAsync(
+        int exercicioId,
+        int usuariaId,
+        CancellationToken cancellationToken)
+    {
+        var exercicio = await _repository.BuscarPorIdEUsuariaAsync(
+            exercicioId, usuariaId, cancellationToken);
+
+        if (exercicio is null)
+        {
+        return null;
+        }
+
+        return ParaResposta(exercicio);
+    }
+
+    public async Task<ExercicioRespostaDTO?> EditarAsync(
+        int exercicioId,
+        int usuariaId,
+        AtualizarExercicioDTO dto,
+        CancellationToken cancellationToken)
+    {
+        var (nome, grupoMuscular) = ValidarDados(dto.Nome, dto.GrupoMuscular);
+
+        bool atualizado = await _repository.AtualizarAsync(
+            exercicioId, usuariaId, nome, grupoMuscular, cancellationToken);
+
+        if (!atualizado)
+        {
+        return null;
+        }
+
+        return new ExercicioRespostaDTO
+    {
+        Id = exercicioId,
+        Nome = nome,
+        GrupoMuscular = grupoMuscular
+    };
+}
+
+    public async Task<ResultadoExclusaoExercicio> ExcluirAsync(
+        int exercicioId,
+        int usuariaId,
+        CancellationToken cancellationToken)
+    {
+        bool excluido = await _repository.ExcluirSeSemTreinoAsync(
+            exercicioId, usuariaId, cancellationToken);
+
+        if (excluido)
+        {
+            return ResultadoExclusaoExercicio.Excluido;
+        }
+
+        var exercicio = await _repository.BuscarPorIdEUsuariaAsync(
+            exercicioId, usuariaId, cancellationToken);
+
+        return exercicio is null
+            ? ResultadoExclusaoExercicio.NaoEncontrado
+            : ResultadoExclusaoExercicio.VinculadoATreino;
     }
 
     private static (string Nome, string GrupoMuscular) ValidarDados(
@@ -67,4 +143,12 @@ public class ExercicioService
 
         return (nomeNormalizado, grupoPadronizado);
     }
+
+}
+
+public enum ResultadoExclusaoExercicio
+{
+    Excluido,
+    NaoEncontrado,
+    VinculadoATreino
 }
