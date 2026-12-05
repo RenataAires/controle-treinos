@@ -78,6 +78,11 @@ namespace api.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("INTEGER");
 
+                    b.Property<bool>("Ativa")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER")
+                        .HasDefaultValue(true);
+
                     b.Property<decimal>("CargaSugerida")
                         .HasColumnType("TEXT");
 
@@ -98,7 +103,8 @@ namespace api.Migrations
                     b.HasIndex("ExercicioId");
 
                     b.HasIndex("TreinoId", "Ordem")
-                        .IsUnique();
+                        .IsUnique()
+                        .HasFilter("\"Ativa\" = 1");
 
                     b.ToTable("SeriesTreino");
                 });
