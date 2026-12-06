@@ -63,8 +63,11 @@ public class AppDbContext : DbContext
             entity.Property(serie => serie.Ordem).IsRequired();
             entity.Property(serie => serie.RepeticoesAlvo).IsRequired();
             entity.Property(serie => serie.CargaSugerida).IsRequired();
+            entity.Property(serie => serie.Ativa).IsRequired().HasDefaultValue(true);
 
-            entity.HasIndex(serie => new { serie.TreinoId, serie.Ordem }).IsUnique();
+            entity.HasIndex(serie => new { serie.TreinoId, serie.Ordem })
+                .IsUnique()
+                .HasFilter("\"Ativa\" = 1");
 
             entity.HasOne(serie => serie.Treino)
                 .WithMany(treino => treino.Series)

@@ -8,6 +8,7 @@ public class SerieTreino
     public int Ordem { get; set; }
     public int RepeticoesAlvo { get; set; }
     public decimal CargaSugerida { get; set; }
+    public bool Ativa { get; set; } = true;
 
     public Treino Treino { get; set; } = null!;
     public Exercicio Exercicio { get; set; } = null!;
